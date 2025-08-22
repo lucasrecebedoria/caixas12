@@ -1,0 +1,59 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><title>Abastecimento • MoveBuss</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="header no-print">
+  <div class="brand"><img src="assets/logo.png" alt="logo"/><span>Abastecimento</span></div>
+  <div class="actions">
+    <a class="btn ghost" href="home.html">Home</a>
+  </div>
+</header>
+<main class="content">
+  <div class="card">
+    <h2>Novo Abastecimento</h2>
+    <form id="formAb" class="form">
+      <div class="grid3">
+        <label>Tipo de Validador
+          <select id="validador" class="input" required>
+            <option value="PRODATA">PRODATA</option>
+            <option value="DIGICON">DIGICON</option>
+          </select>
+        </label>
+        <label>Quantidade de Bordos
+          <input id="bordos" type="number" class="input" min="1" required>
+        </label>
+        <label>Valor (R$)
+          <input id="valor" class="input" readonly>
+        </label>
+      </div>
+      <div class="grid3">
+        <label>Prefixo
+          <div style="display:flex; gap:6px; align-items:center">
+            <span class="pill">55</span>
+            <input id="prefixo" class="input" maxlength="3" placeholder="___" pattern="\d{3}" required>
+          </div>
+        </label>
+        <label>Data
+          <input id="data" class="input" readonly>
+        </label>
+        <label>Matrícula Motorista
+          <input id="matMotorista" class="input" required>
+        </label>
+      </div>
+      <div class="grid2">
+        <label>Matrícula Recebedor
+          <input id="matRecebedor" class="input" readonly>
+        </label>
+        <label>Observações (opcional)
+          <input id="obs" class="input" placeholder="—">
+        </label>
+      </div>
+      <div style="display:flex; gap:10px">
+        <button class="btn" type="submit">Salvar & Imprimir</button>
+        <button class="btn ghost" type="button" id="sangriaBtn">Sangria</button>
+      </div>
+      <div class="footer-note">Valor é calculado automaticamente: bordos × 5. Não é possível editar.</div>
+    </form>
+  </div>
+</main>
+<script type="module" src="js/abastecimento.js"></script>
+</body></html>

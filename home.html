@@ -1,0 +1,36 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><title>Home • MoveBuss</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="header no-print">
+  <div class="brand"><img src="assets/logo.png" alt="logo"/><span>MoveBuss • Caixa</span></div>
+  <div class="actions">
+    <a class="btn ghost" href="alterar-senha.html">Alterar Senha</a>
+    <button id="logoutBtn" class="btn">Sair</button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar no-print">
+    <div id="userBadge" class="badge green">Carregando...</div>
+    <nav class="menu" style="margin-top:14px">
+      <button id="abrirCaixa">Abrir Caixa</button>
+      <button id="fecharCaixa">Fechar Caixa</button>
+      <a id="goAbastecer" class="link hidden" href="abastecimento.html">Abastecimento</a>
+      <a class="link" href="resumo.html">Resumo do Caixa</a>
+      <a class="link" href="relatorios.html">Relatórios</a>
+      <a id="usersLink" class="link hidden" href="usuarios.html">Gestão de Usuários</a>
+    </nav>
+  </aside>
+  <main class="content">
+    <div class="card">
+      <h2>Status do Caixa</h2>
+      <div class="kpi">
+        <div class="pill">Data: <span id="hoje"></span></div>
+        <div class="pill">Situação: <span id="situacao">—</span></div>
+        <div class="pill">Caixa ID: <span id="caixaId">—</span></div>
+      </div>
+      <div class="footer-note">A tela de abastecimento só aparece quando há um caixa aberto hoje.</div>
+    </div>
+  </main>
+</div>
+<script type="module" src="js/home.js"></script>
+</body></html>

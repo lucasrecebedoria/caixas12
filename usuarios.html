@@ -1,0 +1,33 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><title>Gestão de Usuários • MoveBuss</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="header no-print">
+  <div class="brand"><img src="assets/logo.png" alt="logo"/><span>Gestão de Usuários</span></div>
+  <div class="actions">
+    <a href="home.html" class="btn ghost">Home</a>
+  </div>
+</header>
+<main class="content">
+  <div class="card">
+    <div class="grid3">
+      <label>Buscar por nome
+        <input id="qNome" class="input" placeholder="Digite parte do nome">
+      </label>
+      <label>Buscar por matrícula
+        <input id="qMat" class="input" placeholder="Ex: 70029">
+      </label>
+      <div style="display:flex; align-items:end; gap:8px">
+        <button id="filtrar" class="btn">Filtrar</button>
+        <button id="limpar" class="btn ghost">Limpar</button>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <table class="table">
+      <thead><tr><th>Nome</th><th>Matrícula</th><th>Perfil</th><th>Ações</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</main>
+<script type="module" src="js/usuarios.js"></script>
+</body></html>
